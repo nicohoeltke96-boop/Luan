@@ -3,20 +3,23 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LUAN">
 <meta name="theme-color" content="#eaf4ff"><link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>LUAN</title></head><body><main>
-<header><h1 id="title">Baby Luan</h1><p id="due"></p></header>
-<div id="orb"></div>
+<header><h1 id="title">Baby</h1><p id="due"></p></header>
+<div id="welcome"><h2 id="hello"></h2><label id="frame"><img id="pic" alt="Euer Foto" hidden><span id="add">📷 Foto hinzufügen</span><input id="photo" type="file" accept="image/*" hidden></label><p class="note">Zum Ändern auf das Bild tippen</p><button id="mkcard" type="button">💌 Geburtskarte erstellen</button></div>
+<div id="orb" role="button" tabindex="0" aria-label="Herztöne abspielen oder stoppen"></div>
+<p id="hint" class="hint">Tippe auf das Baby für Herztöne</p>
+<section class="count"><h3 id="ctitle"></h3><div id="count"></div></section>
 <h2 id="week"></h2>
 <input id="slider" type="range" min="0" max="280" aria-label="Schwangerschaftstag">
+<p id="pct"></p><div class="bar"><span id="fill"></span></div>
+<section><p>Geburtstermin</p><button id="date" type="button"></button><label>Name des Babys<input id="name" placeholder="Name eintragen"></label></section>
 <button id="today" class="link">Zurück zu heute</button>
-<section><div class="stats"><p>Größe<b id="size"></b></p><p>Gewicht<b id="weight"></b></p></div>
-<p id="text"></p><label class="link">Eigenes Bild für diese Woche wählen<input id="photo" type="file" accept="image/*" hidden></label>
-<p class="note">Durchschnittswerte, jedes Baby wächst individuell. Die Zeichnung ist eine vereinfachte Darstellung, kein medizinisches Bild.</p></section>
-<section class="count"><h3 id="ctitle"></h3><div id="count"></div></section>
 <section><h3>Aufgaben</h3><div id="tasks"></div></section>
-<section><h3>Kategorien</h3><div id="cats"></div><form id="newcat"><input placeholder="Neue Kategorie" required><button>Anlegen</button></form></section>
-<details><summary>Verlauf</summary><div id="timeline"></div></details>
-<details><summary>Einstellungen</summary>
-<label>Geburtstermin<input id="date" type="date"></label><label>Name des Babys<input id="name"></label>
-<button id="export">Backup exportieren</button><label class="btn">Backup importieren<input id="import" type="file" accept=".json" hidden></label>
-<button id="reset" class="danger">Alle Daten löschen</button></details>
-</main><script src="app.js"></script></body></html>
+<section><h3>Erinnerungen</h3><form id="newmemo"><textarea rows="2" placeholder="Zum Beispiel: erster Tritt" required></textarea><button>Merken</button></form><div id="memos"></div></section>
+<section><h3>Arzttermine</h3><div id="visits"></div>
+<form id="newvisit"><select aria-label="Kategorie"><option>Frauenarzt</option><option>Hebamme</option><option>Ultraschall</option><option>Klinik</option><option>Kinderarzt</option><option>Sonstiges</option></select>
+<input id="who" placeholder="Bei wem? z. B. Name der Praxis"><button id="visit" type="button"></button><label>Uhrzeit<input id="time" type="time"></label><button>Termin speichern</button></form></section>
+<button id="reset" type="button" class="danger wide">Alle Daten löschen</button>
+</main><dialog id="cardbox"><h3>Geburtskarte</h3>
+<div id="cardform"><p>Geburtsdatum</p><button id="bdate" type="button"></button><label>Uhrzeit<input id="btime" type="time"></label><label>Gewicht in Gramm<input id="bg" inputmode="numeric" placeholder="z. B. 3400"></label><label>Größe in cm<input id="bcm" inputmode="decimal" placeholder="z. B. 51"></label><button id="make" type="button">Karte ansehen</button></div>
+<div id="cardview" hidden><img id="cardimg" alt="Deine Geburtskarte"><button id="share" type="button">Teilen oder speichern</button><p class="note">Du kannst auch lange auf das Bild drücken.</p><button id="edit" type="button">Angaben ändern</button></div>
+<button id="cardclose" type="button">Schließen</button></dialog><dialog id="cal"></dialog><script src="app.js"></script></body></html>
