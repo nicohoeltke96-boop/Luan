@@ -1,0 +1,22 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LUAN">
+<meta name="theme-color" content="#eaf4ff"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>LUAN</title></head><body><main>
+<header><h1 id="title">Baby Luan</h1><p id="due"></p></header>
+<div id="orb"></div>
+<h2 id="week"></h2>
+<input id="slider" type="range" min="0" max="280" aria-label="Schwangerschaftstag">
+<button id="today" class="link">Zurück zu heute</button>
+<section><div class="stats"><p>Größe<b id="size"></b></p><p>Gewicht<b id="weight"></b></p></div>
+<p id="text"></p><label class="link">Eigenes Bild für diese Woche wählen<input id="photo" type="file" accept="image/*" hidden></label>
+<p class="note">Durchschnittswerte, jedes Baby wächst individuell. Die Zeichnung ist eine vereinfachte Darstellung, kein medizinisches Bild.</p></section>
+<section class="count"><h3 id="ctitle"></h3><div id="count"></div></section>
+<section><h3>Aufgaben</h3><div id="tasks"></div></section>
+<section><h3>Kategorien</h3><div id="cats"></div><form id="newcat"><input placeholder="Neue Kategorie" required><button>Anlegen</button></form></section>
+<details><summary>Verlauf</summary><div id="timeline"></div></details>
+<details><summary>Einstellungen</summary>
+<label>Geburtstermin<input id="date" type="date"></label><label>Name des Babys<input id="name"></label>
+<button id="export">Backup exportieren</button><label class="btn">Backup importieren<input id="import" type="file" accept=".json" hidden></label>
+<button id="reset" class="danger">Alle Daten löschen</button></details>
+</main><script src="app.js"></script></body></html>
